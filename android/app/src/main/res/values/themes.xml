@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.StockResearch" parent="android:Theme.Material.NoActionBar" />
+</resources>

@@ -1,0 +1,33 @@
+{
+  "release_version": "1.0.0",
+  "release_date": "2026-12-05T12:24:01.764861+00:00",
+  "project_name": "Agentic AI Stock Market Researcher (India: NSE | BSE | MCX)",
+  "included_modules": [
+    "backend",
+    "frontend",
+    "android",
+    "docs",
+    "infrastructure",
+    "scripts",
+    "tests"
+  ],
+  "file_count": 535,
+  "build_status": {
+    "backend_pytest": "passed (33/33)",
+    "frontend_vitest_tsc_next_build": "passed (5/5 Vitest, Next.js build OK)",
+    "android_gradle": "passed (testDebugUnitTest + assembleDebug BUILD SUCCESSFUL)"
+  },
+  "test_status": "verified",
+  "known_issues": [
+    "KI-001: Docker CLI not installed on build host; Compose files validated syntactically.",
+    "KI-002: External NSE/BSE/MCX, Broker, News, and LLM API keys unconfigured by default."
+  ],
+  "external_dependencies": [
+    "PostgreSQL 16 / TimescaleDB",
+    "Redis 7",
+    "Licensed NSE/BSE/MCX data or Broker read-only APIs",
+    "OpenAI / Anthropic / Gemini / Ollama"
+  ],
+  "zip_location": "release/Agentic_AI_Stock_Market_Researcher.zip",
+  "package_size_bytes": 555832
+}
